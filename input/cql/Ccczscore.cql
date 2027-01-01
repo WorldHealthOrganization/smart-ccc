@@ -105,8 +105,8 @@ define existingvisual:
 
 define zscorefrommuac:
   if existingmuac is null then 0.0
-  else if existingmuac < 115 'mnm' then -3.0
-  else if existingmuac < 125 'mnm' then -2.0
+  else if existingmuac < 115 'mm' then -3.0
+  else if existingmuac < 125 'mm' then -2.0
   else 0.0
 
 define estimatedweight:
